@@ -4,6 +4,6 @@ linux_url=https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.2.15.tar.xz
 # https://cdn.kernel.org/pub/linux/kernel/v7.x/sha256sums.asc
 linux_sha256=d0f6b1d7324c937ccaeb5c4ca7084bfcf71db2edb3e2d3a31f0ad83a681809ab
 
-driver_commit=bd8bf06258669f027fa0c0a0f3a8e830d881aa59
-driver_url=https://codeload.github.com/leifliddy/macbook12-audio-driver/tar.gz/bd8bf06258669f027fa0c0a0f3a8e830d881aa59
-driver_sha256=a54caa0bd4b0a6b579e4f79f569e98f44477e0206c23e3fb696a1ce8c8429cc1
+driver_commit=e204ce5649c9a48b2e73109a0d102139b75b66bb
+driver_url=https://codeload.github.com/leifliddy/macbook12-audio-driver/tar.gz/e204ce5649c9a48b2e73109a0d102139b75b66bb
+driver_sha256=a3d56bf0f20bc5d254c254eeb2d8851bc3df1033c3f03fa1be00f804525df482
