@@ -25,6 +25,8 @@ updates:
       - /containers/zizmor
     schedule:
       interval: weekly
+    cooldown:
+      default-days: 7
     ignore:
       # Refresh the digest of Fedora 45 without switching Fedora releases.
       - dependency-name: fedora
