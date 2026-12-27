@@ -19,9 +19,10 @@ updates:
     # Declare the public registry so Dependabot's egress proxy allows it.
     registries:
       - fedora
+    # Keep Dockerfiles outside .github/ so Dependabot can open Docker update PRs.
     directories:
-      - /.github/containers/fedora45
-      - /.github/containers/zizmor
+      - /containers/fedora45
+      - /containers/zizmor
     schedule:
       interval: weekly
     ignore:

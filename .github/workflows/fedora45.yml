@@ -32,7 +32,7 @@ jobs:
       - name: Run zizmor
         shell: bash
         run: |
-          docker build --pull --tag macbook12-zizmor .github/containers/zizmor
+          docker build --pull --tag macbook12-zizmor containers/zizmor
           docker run --rm --network none --read-only --cap-drop ALL \
             --security-opt=no-new-privileges \
             --mount "type=bind,source=$GITHUB_WORKSPACE/.github,target=/audit/.github,readonly" \
@@ -63,7 +63,7 @@ jobs:
         shell: bash
         run: |
           mkdir -p dist/ci/logs
-          docker build --pull --tag macbook12-fedora45 .github/containers/fedora45
+          docker build --pull --tag macbook12-fedora45 containers/fedora45
           # Mock needs mount privileges in the disposable GitHub-hosted VM.
           docker run --detach --name fedora45-ci --privileged \
             --mount "type=bind,source=$GITHUB_WORKSPACE,target=/project,readonly" \
@@ -156,7 +156,7 @@ jobs:
         id: candidate
         shell: bash
         run: |
-          docker build --pull --tag macbook12-fedora45 .github/containers/fedora45
+          docker build --pull --tag macbook12-fedora45 containers/fedora45
           docker run --detach --name copr-submit \
             --mount "type=bind,source=$RUNNER_TEMP/copr-rpms/srpm,target=/srpm,readonly" \
             --mount "type=bind,source=$GITHUB_WORKSPACE/scripts/copr-candidate.py,target=/copr-candidate.py,readonly" \
